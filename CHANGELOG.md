@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-16
+
 ### Added
 
 - First version of the DATS 24 électricité integration: a dynamic price device (current and next all-in price in EUR/kWh) built from the Belgian day-ahead market (Energy-Charts) and the terms of the user's contract (margin, network costs, VAT).
@@ -25,4 +27,5 @@ the notes of the version's GitHub Release.
 
 - The template's demo devices, weather provider, scene trigger, action and widget.
 
-[Unreleased]: https://github.com/gboulvin/gladys-dats-24-electricite/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-dats-24-electricite/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-dats-24-electricite/releases/tag/v1.1.0
