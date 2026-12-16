@@ -2,7 +2,7 @@
   "name": "gladys-dats-24-electricite",
   "version": "1.0.0",
   "private": true,
-  "description": "Official starter template to build an external integration for Gladys Assistant with the JavaScript SDK.",
+  "description": "DATS 24 électricité integration for Gladys Assistant: dynamic contract prices.",
   "type": "module",
   "main": "index.js",
   "scripts": {

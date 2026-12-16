@@ -12,6 +12,17 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the DATS 24 électricité integration, created from the Gladys JavaScript template.
+- First version of the DATS 24 électricité integration: a dynamic price device (current and next all-in price in EUR/kWh) built from the Belgian day-ahead market (Energy-Charts) and the terms of the user's contract (margin, network costs, VAT).
+- Scene trigger `price_level_changed`, scene actions `refresh_prices` and `find_cheapest_window`, dashboard widget `dynamic_price`.
+- Manifest and documentation in English, French, German and Spanish; Belgium (`BE`) only, cloud transport.
+- Cover image drawn for the integration.
+
+### Changed
+
+- Integration SDK checked: `@gladysassistant/integration-sdk` 0.16.1 is already the latest version.
+
+### Removed
+
+- The template's demo devices, weather provider, scene trigger, action and widget.
 
 [Unreleased]: https://github.com/gboulvin/gladys-dats-24-electricite/commits/main

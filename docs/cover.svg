@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <rect width="800" height="534" fill="#0b2a4a"/>
+  <rect y="400" width="800" height="134" fill="#071d35"/>
+  <g fill="#ffb81c">
+    <rect x="90" y="300" width="60" height="100" rx="6" opacity="0.55"/>
+    <rect x="170" y="240" width="60" height="160" rx="6" opacity="0.7"/>
+    <rect x="250" y="330" width="60" height="70" rx="6" opacity="0.5"/>
+    <rect x="330" y="360" width="60" height="40" rx="6" opacity="0.45"/>
+    <rect x="410" y="270" width="60" height="130" rx="6" opacity="0.65"/>
+    <rect x="490" y="210" width="60" height="190" rx="6" opacity="0.85"/>
+    <rect x="570" y="310" width="60" height="90" rx="6" opacity="0.55"/>
+  </g>
+  <polygon points="640,60 560,170 612,170 590,260 690,140 636,140" fill="#ffb81c"/>
+  <text x="90" y="110" font-family="DejaVu Sans, Arial, sans-serif" font-size="78" font-weight="700" fill="#ffffff">DATS 24</text>
+  <text x="90" y="170" font-family="DejaVu Sans, Arial, sans-serif" font-size="44" fill="#ffb81c">électricité</text>
+  <text x="90" y="470" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#cfe0f2">Contrat dynamique · Gladys Assistant</text>
+</svg>
