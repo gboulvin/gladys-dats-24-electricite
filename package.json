@@ -1,6 +1,6 @@
 {
   "name": "gladys-dats-24-electricite",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "DATS 24 électricité integration for Gladys Assistant: dynamic contract prices.",
   "type": "module",
