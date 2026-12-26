@@ -32,13 +32,15 @@ const LEVEL_STATUS = {
 };
 
 const ct = (price) => `${(price * 100).toFixed(2)} ct/kWh`;
-const clock = (ms) =>
-  new Intl.DateTimeFormat('fr-BE', {
-    timeZone: TIMEZONE,
-    hour: '2-digit',
-    minute: '2-digit',
-    hour12: false,
-  }).format(new Date(ms));
+// Built once: an Intl formatter holds native memory the GC does not see, so
+// creating one at every call grows the container's memory.
+const CLOCK_FORMATTER = new Intl.DateTimeFormat('fr-BE', {
+  timeZone: TIMEZONE,
+  hour: '2-digit',
+  minute: '2-digit',
+  hour12: false,
+});
+const clock = (ms) => CLOCK_FORMATTER.format(new Date(ms));
 
 const HORIZON_MS = 24 * 3600_000;
 // A chart takes up to 300 points: keep one point per slot over the next 24 h.
